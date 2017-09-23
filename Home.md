@@ -1,11 +1,15 @@
 # Sommaire
-    
-    ## Installation et modification
-        Installation
-        Modification
-    ## Commencer
-    ## Fonction Basique
-        ### MVC
-        ### Non MVC
-    ## Bibliothèque
-    ## Helper
+
+## Installation et Modification
+* Installation
+* Modification
+
+## Bien commencer
+* Fonctions générales
+* MVC
+* Non MVC
+
+## Bibliothèque
+
+## Helper
+
