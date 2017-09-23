@@ -1,7 +1,7 @@
 # Sommaire
 
 ## Installation et Modification
-* Installation
+* [Installation](https://github.com/Loquicom/Fraquicom/wiki/Installation)
 * Modification
 
 ## Bien commencer
