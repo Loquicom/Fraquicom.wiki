@@ -66,7 +66,8 @@ Ce sont les quatre fichiers de configuration de l'application
 
 **_route.php_** :  
 
-Il est tous à fait possible d'ajouter d'autre fichier de config et de les charger soit au démarage dans le fichier load.php, soit après avec le [Loader]() du framework
+Il est tous à fait possible d'ajouter d'autre fichier de config et de les charger soit au démarage dans le fichier load.php, soit après avec le [Loader]() du framework  
+**Suite à un problème il n'est pour l'instant pas possible d'utiliser le Loader pour charger des fichiers de config**
 
 ***
 
