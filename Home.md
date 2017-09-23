@@ -10,6 +10,18 @@
 * Non MVC
 
 ## Bibliothèque
+* Cookie
+* Database
+* Email
+* Parser
+* Session
 
 ## Helper
-
+* Check Value
+* Date
+* Debug
+* File
+* Image
+* Ip
+* String
+* Url
