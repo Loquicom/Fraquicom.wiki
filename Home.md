@@ -2,7 +2,7 @@
 
 ## Installation et Modification
 * [Installation](https://github.com/Loquicom/Fraquicom/wiki/Installation)
-* Modification
+* [Modification](https://github.com/Loquicom/Fraquicom/wiki/Modification)
 
 ## Bien commencer
 * Fonctions générales
