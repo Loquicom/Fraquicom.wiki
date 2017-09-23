@@ -59,12 +59,16 @@ Une fois le dossier application généré celui-ci contient un dossier config av
 Ce sont les quatre fichiers de configuration de l'application
 
 **_config.php_** :  
+Paramètre généraux du framework. Le mode debug pour afficher ou non les erreurs, la liste des emails des developpeurs, la version et le nom de l'application, et le nom de la session
 
 **_database.php_** :  
+Les informations de connexion à la base de données, ainsi que la possibilité d'indiquer un prefix pour les tables de la base
 
 **_load.php_** :  
+Indiquer les fichiers à charger au chargement du framework. Le all permet de charger tous les fichiers d'un type
 
 **_route.php_** :  
+Indique le fichier a charger comme page d'index, ainsi que la page pour les erreurs 404
 
 Il est tous à fait possible d'ajouter d'autre fichier de config et de les charger soit au démarage dans le fichier load.php, soit après avec le [Loader]() du framework  
 **Suite à un problème il n'est pour l'instant pas possible d'utiliser le Loader pour charger des fichiers de config**
