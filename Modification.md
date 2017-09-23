@@ -1,5 +1,14 @@
 ## Raccourcis
-1. 
+1. [Régénération des paramètres de l'installation](#régénération-des-paramètres-de-linstallation)
+2. [Remise à zéro](#remise-à-zéro)
+
+***
+
+## Régénération des paramètres de l'installation
+
+***
+
+## Remise à zéro
 
 ***
 
