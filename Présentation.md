@@ -23,7 +23,9 @@ Toutes les fonction de la class Config sont disponible dans l'attribut load (`$t
 **_Utilisation des class_** :  
 Pour utiliser les différents type de class il suffit d'utiliser la méthode portant leur nom  
 (pour un controller `$this->controller(nomController)`, pour un objet `$this->object(nomObjet)`  
-Le nom n'est pas sensible à la casse
+Le nom n'est pas sensible à la casse.  
+Il est aussi possible d'appeler une class directement comme un attribut de Fraquicom. Les class pouvant être appeler sont celle des bibliothèque, des models (pour le mode mvc), et des objects (pour le mode non mvc). Si une bibliothèque et un model/object portent le même nom c'est la bibliothèque qui seras retourné en priorité (`$this->image` retourneune instance de la  bibliothèque image ou du model/object image).  
+Il y a une particularité pour la bibliothèque ou le model/object appelé database, `$this->db` fonctionne aussi pour plus de rapidité
 
 **_POST et GET_** :  
 Il est toujours possible d'accéder au valeur de `$_POST` et `$_GET` directement, cependant la class Fraquicom propose une alternative à travers les méthode post (`$this->post()`) et get (`$this->get()`). Ces fonctions prennent autant de paramètre que de clef nécessaire (`$this->post('clef1', 'clef2, 'clef3')` correspond à `$_POST['clef1']['clef2']['clef3']`) et retourne la valeur ou false si elle ne sont pas présente dans le tableau
@@ -31,6 +33,9 @@ Il est toujours possible d'accéder au valeur de `$_POST` et `$_GET` directement
 ***
 
 ## Class Config
+La class config permet d'accéder aux valeurs dans les fichiers de config chargé.  
+Pour ce faire elle dispose d'une méthode `get()`. Comme les méthodes post et get de Fraquicom elle prend autant de paramètre que de clef nécessaire pour accéder à la valeur.
+Il est aussi possible d'accéder à une valeur simple (une seul clef) comme a un attribut (`$this->config->clef` depuis la class Fraquicom)
 
 ***
 
