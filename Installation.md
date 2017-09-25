@@ -71,7 +71,6 @@ Indiquer les fichiers à charger au chargement du framework. Le all permet de ch
 Indique le fichier a charger comme page d'index, ainsi que la page pour les erreurs 404
 
 Il est tous à fait possible d'ajouter d'autre fichier de config et de les charger soit au démarage dans le fichier load.php, soit après avec le [Loader]() du framework  
-**Suite à un problème il n'est pour l'instant pas possible d'utiliser le Loader pour charger des fichiers de config**
 
 ***
 
