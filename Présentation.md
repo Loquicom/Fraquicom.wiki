@@ -6,6 +6,27 @@
 ***
 
 ## Class Fraquicom
+La class Fraquicom est la class principale du framework, les class FC_Model, FC_Controller et FC_Object (qui sont les class de bases utilisé pour tous les models, controllers, objects) héritent toutes de celle-ci. Pour les fichier php en mode non mvc elle est aussi disponible dans la variable `$fc`. Il est de toutes façon possible de récupérer une instance depuis n'importe où avec la fonction `get_instance()`.
+
+La class Fraquicom gère : 
+* Le chargement de fichier / class à l'aide de la [class Loader](#class-loader)
+* L'accès au fichier de config à l'aide la [class Config](#class-config)
+* L'utilisation des méthodes des objets / models / controllers / bibliothèque 
+* L'accès a $_POST et $_GET
+
+**_Loader_** :  
+Toutes les fonction de la class Loader sont disponible dans l'attribut load (`$this->load` ou `$fc->load`)
+
+**_Config_** :  
+Toutes les fonction de la class Config sont disponible dans l'attribut load (`$this->config` ou `$fc->config`)
+
+**_Utilisation des class_** :  
+Pour utiliser les différents type de class il suffit d'utiliser la méthode portant leur nom  
+(pour un controller `$this->controller(nomController)`, pour un objet `$this->object(nomObjet)`  
+Le nom n'est pas sensible à la casse
+
+**_POST et GET_** :  
+Il est toujours possible d'accéder au valeur de `$_POST` et `$_GET` directement, cependant la class Fraquicom propose une alternative à travers les méthode post (`$this->post()`) et get (`$this->get()`). Ces fonctions prennent autant de paramètre que de clef nécessaire (`$this->post('clef1', 'clef2, 'clef3')` correspond à `$_POST['clef1']['clef2']['clef3']`) et retourne la valeur ou false si elle ne sont pas présente dans le tableau
 
 ***
 
