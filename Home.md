@@ -5,7 +5,7 @@
 * [Modification](https://github.com/Loquicom/Fraquicom/wiki/Modification)
 
 ## Bien commencer
-* Présentation
+* [Présentation](https://github.com/Loquicom/Fraquicom/wiki/Présentation)
 * MVC
 * Non MVC
 
