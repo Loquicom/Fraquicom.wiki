@@ -25,4 +25,4 @@ Après ces trois opération le framework est totalement réinitialisé. Pour [l'
 
 ***
 
-[Précédent (Installation)](https://github.com/Loquicom/Fraquicom/wiki/Installation/) - [Retour à l'accueil](https://github.com/Loquicom/Fraquicom/wiki) - [Suivant ()]()
+[Précédent (Installation)](https://github.com/Loquicom/Fraquicom/wiki/Installation/) - [Retour à l'accueil](https://github.com/Loquicom/Fraquicom/wiki) - [Suivant (Présentation)](https://github.com/Loquicom/Fraquicom/wiki/Présentation)
