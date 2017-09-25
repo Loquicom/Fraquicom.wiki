@@ -47,7 +47,8 @@ Il est aussi possible d'appeler une class directement comme un attribut de Fraqu
 Il y a une particularité pour la bibliothèque ou le model/object appelé database, `$this->db` fonctionne aussi pour plus de rapidité
 
 **_POST et GET_** :  
-Il est toujours possible d'accéder au valeur de `$_POST` et `$_GET` directement, cependant la class Fraquicom propose une alternative à travers les méthode post (`$this->post()`) et get (`$this->get()`). Ces fonctions prennent autant de paramètre que de clef nécessaire (`$this->post('clef1', 'clef2, 'clef3')` correspond à `$_POST['clef1']['clef2']['clef3']`) et retourne la valeur ou false si elle ne sont pas présente dans le tableau
+Il est toujours possible d'accéder au valeur de `$_POST` et `$_GET` directement, cependant la class Fraquicom propose une alternative à travers les méthode post (`$this->post()`) et get (`$this->get()`). Ces fonctions prennent autant de paramètre que de clef nécessaire (`$this->post('clef1', 'clef2, 'clef3')` correspond à `$_POST['clef1']['clef2']['clef3']`) et retourne la valeur ou false si elle ne sont pas présente dans le tableau  
+**Le multi clef est en cours de déploiement**
 
 ***
 
