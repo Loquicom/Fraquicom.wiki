@@ -1,7 +1,7 @@
 ## Raccourcis
 1. [Régénération des paramètres de l'installation](#régénération-des-paramètres-de-linstallation)
 2. [Remise à zéro](#remise-à-zéro)
-3. [Mise à jour](#mise-a-jour)
+3. [Mise à jour](#mise-à-jour)
 
 ***
 
