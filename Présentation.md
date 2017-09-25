@@ -1,7 +1,26 @@
 ## Raccourcis
+* [Routage URL](#routage-url)
 * [Class Fraquicom](#class-fraquicom)
 * [Class Config](#class-config)
 * [Class Loader](#class-loader)
+
+***
+
+## Routage URL
+Fraquicom utilise un système de routage sur l'url qui varie en fonction du mode
+
+**_MVC_** :  
+Dans ce mode l'url se dépose de la façon suivante :  
+http://monsite.com/Controller/methode/param-1/param-2/.../param-n  
+Si l'utilisateur rentre juste le nom du site il seras redirigé sur le controller d'accueil du fichier de configuration application/config/route.php (`$route['index'] = 'Controller'` ou `$route['index'] = 'Controller/methode'`).  
+Si juste le controller est indiqué, la méthode index de ce dernier est chargé.
+
+**_Non MVC_** :  
+Dans ce mode l'url se dépose de la façon suivante :  
+http://monsite.com/Dossier-1/Dossier-2/.../Dossier-n/fichierPHP  
+Si l'utilisateur rentre juste le nom du site il seras redirigé sur le fichier PHP d'accueil du fichier de configuration application/config/route.php (`$route['index'] = 'fichier'` ou `$route['index'] = 'Dossier/.../Dossier/fichier'`).  
+
+Le controller est le fichiers sont chargés à l'aide le la [class Loader](#class-loader) disponilbe dans la class Fraquicom
 
 ***
 
@@ -41,12 +60,15 @@ Il est aussi possible d'accéder à une valeur simple (une seul clef) comme a un
 
 ## Class Loader
 La class Loader permet de charger les fichiers et les class du projet.  
-Pour ce faire chaque types de fichier/class possèdent une méthode portant son nom permettant de charger le fichier (model pour les models, controller pour les controllers, object pour les class, library pour les bibliothèques). Ces métohde s’appellent depuis la class Fraquicom `$this->load->controller(nomController)`.  
+Pour ce faire chaque types de fichier/class possèdent une méthode portant son nom permettant de charger le fichier (model pour les models, controller pour les controllers, object pour les class, library pour les bibliothèques). Ces métohde s’appellent depuis la class Fraquicom `$this->load->controller(nomController)`.
+  
 Il aussi possible de charger des fichiers php (mode non mvc) ou des vues (mode mvc) pour ce faire il faut utiliser les fonctions file et view (`$this->load->file(nom)` ou `$this->load->view(nom)`). Ces méthodes peuvent prendre jusqu'à trois paramètres. Le premier est le nom du fichier/vue, le second un tableau de paramètre qui seras convertir ne variable pour le fichier/vue (`array('var' => 'val')` devient `$val = 'var'` dans le fichier), et le troisième paramètre indique si il faut retourner le contenue du fichier pour le mettre dans une variable ou l'afficher (par défaut la valeur est à false et le contenue est afficher).  
+
 Il aussi possible de charger des fichiers d'helpers qui contiennent des fonctions utilise sur un thème avec la méthode helper (`$this->load->helper(nomHelper)`).  
+
 Le nom passer en paramètres doit être celui du fichier et de la class (dans le cas d'un model, d'un controller, d'un objet, et d'une bibliothèque), avec la même casse.  
 Si l'utilisateur à ajouter un helper ou une bibliothèque portant le même nom qu'une déjà présente dans le framework, sin fichier seras chargé en priorité.  
-En cas d'erreur lors du chargement une LoaderException seras émise.
+En cas d'erreur lors du chargement une LoaderException seras émise.  
 Enfin voici le chemin ou doivent être placé les fichiers pour être chargés : 
 * Controller : application/controller/
 * Model : application/model/
@@ -56,7 +78,7 @@ Enfin voici le chemin ou doivent être placé les fichiers pour être chargés :
 * Library : application/library/
 * Helper : application/helper/
 
-Il est possible d'utiliser des sous dossier pour tous ces type de fichier sauf les controllers et les files qui sont chargé à partir de l'url
+Il est possible d'utiliser des sous dossier pour tous ces type de fichier sauf les controllers qui sont chargés à partir de l'url, à cause du découpage efféctuée sur celle-ci
 
 ***
 
