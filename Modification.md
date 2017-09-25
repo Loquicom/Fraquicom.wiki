@@ -1,6 +1,7 @@
 ## Raccourcis
 1. [Régénération des paramètres de l'installation](#régénération-des-paramètres-de-linstallation)
 2. [Remise à zéro](#remise-à-zéro)
+3. [Mise à jour](#mise-a-jour)
 
 ***
 
@@ -22,6 +23,12 @@ Pour remettre le framework à zero il y a trois étape :
 3. Supprimer le fichier local.php dans system/config/
 
 Après ces trois opération le framework est totalement réinitialisé. Pour [l'installation](https://github.com/Loquicom/Fraquicom/wiki/Installation/) veuillez vous référer à la rubrique correspondante
+
+***
+
+## Mise à jour
+Pour mettre à jour Fraquicom il suffit de remplacer le dossier system et le index.php à la racine du framework.  
+Attention les mises à jours majeurs du framework peuvent modifier ou supprimer des fonctionnalités, pensez donc bien à faire une sauvegarde du projet avant toutes mise à jour du framework 
 
 ***
 
