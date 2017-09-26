@@ -33,6 +33,24 @@ Pour charger les fichiers sans ces dossiers la fonction file de Loader fonctionn
 
 \*\* _Les fichiers index.html et .htaccess sont present uniquement pour la sécurité et éviter un accès direct aux fichiers en cas de problèmes avec le routage. Leur présence n'est pas requise pour le fonctionnement optimal du framework, mais il est fortement conseillé de ne pas les supprimer et de les ajouters dans chaque nouveaux dossiers crées_
 
+Pour le cas du non MVC la plupart des utilisation de la class Fraquicom seront faites en dehors d'une class les exemple utiliserons donc la variable `$fc`, cependant dans une class c'est `$this` qu'il faut utiliser (si elle respecte bien les conditions du framework).
+
+**_ajax_** :  
+Dossier pour mettre le fichiers appelés en ajax.
+
+**_class_** :  
+Dossier pour mettre les class utilisées par l'application. Les class peuvent être chargées avec `$fc->load->object('nom')` et utilisé avec `$fc->object('nom')->methode()`.  
+Toutes les class doivent hériter de FC_Object pour un bon fonctionnement et l'utilisation du `$this` de la class Fraquicom.
+
+**_config_** :  
+Dossier contenant les fichiers de configs du framework plus ceux de l'utilisateur. Pour charger un fichier de config le code est `$fc->load->config('nom')`.
+
+**_helper_** :  
+Dossier avec les fichiers d'helpers de l'utilisateur (ensemble de fonction sur un thème). Pour les charger le code est `$fc->load->helper('nom')`.
+
+**_library_** :  
+Dossier avec les bibliothèques de l'utilisateur (class avec des fonctionnalités sur un thème). Pour les charger le code est `$fc->load->library('nom')`, et pour les utiliser `$fc->library('nom')->methode()`. Dans les bibliothèques pour utiliser la class fraquicom il faut récupérer une instance avec la fonction `get_instance()`.
+
 ***
 
 [Précédent (Présentation)](https://github.com/Loquicom/Fraquicom/wiki/Présentation) - [Suivant ()](https://github.com/Loquicom/Fraquicom/wiki/)
