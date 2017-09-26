@@ -1,6 +1,6 @@
 # Menu
 
-### [Accueil](https://github.com/Loquicom/Fraquicom/wiki)
+### [Sommaire](https://github.com/Loquicom/Fraquicom/wiki)
 
 1. Installation et Modification
    * [Installation](https://github.com/Loquicom/Fraquicom/wiki/Installation)
