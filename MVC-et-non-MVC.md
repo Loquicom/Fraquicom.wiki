@@ -1,4 +1,37 @@
-Mvc
+## Raccourcis
+1. [MVC ou non MVC](#mvc-ou-non-mvc)
+2. [MVC](#mvc)
+3. [Non MVC](#non-mvc)
+
+***
+
+## MVC ou non MVC
+**Fraquicom** gère aussi bien les application adoptant une structure _MVC_ (Modèle Vue Contrôleur) que ceux n'adoptant pas structure spécifique.  
+Pour ce faire l'arborescence du dossier application s'adapte au mode choisis et la class Fraquicom (et les class que gère cette dernière) fonctionne légèrement différemment selon le mode choisie.  
+Les spécificité de chaque mode sont détaillé en dessous.  
+
+***
+
+## MVC
+
+***
+
+## Non MVC
+Le mode non MVC est plus libre dans la gestion des fichiers du projet cependant pour assurer le bon fonctionnement du framework et de de ces outils une structure simple à été mise en place. Cette structure permet une grande souplesse quand à sont utilisation et certain dossier ne sont mis qu'à titre de proposition pour l'organisation.  
+L’arborescence du dossier application pour ce mode est le suivant :  
+* ajax [Optionnel]
+* class [Requis*]
+* config [Requis]
+* helper [Requis*]
+* library [Requis*]  
+* fichierExemple
+* index.html [Requis\*\*]
+* .htaccess [Requis\*\*]
+
+\* _Les dossier marqués sont requis pour le fonctionnement optimal du framework l'absence des dossier helper, library et class ne permet l'importation de vos helpers et bibliothèques et class (à charger avec les méthodes helper, library et obect de [Loader](https://github.com/Loquicom/Fraquicom/wiki/Présentation#class-loader)). Cependant il est toujours possible d'utiliser ceux fournit avec le framework.  
+Pour charger les fichiers sans ces dossiers la fonction file de Loader fonctionne parfaitement (**Attention** Les class ne seront plus instancié automatiquement)_
+
+\*\* _Les fichiers index.html et .htaccess sont present uniquement pour la sécurité et éviter un accès direct aux fichiers en cas de problèmes avec le routage. Leur présence n'est pas requise pour le fonctionnement optimal du framework, mais il est fortement conseillé de ne pas les supprimer et de les ajouters dans chaque nouveaux dossiers crées_
 
 ***
 
