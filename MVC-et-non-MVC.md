@@ -13,6 +13,37 @@ Les spécificité de chaque mode sont détaillé en dessous.
 ***
 
 ## MVC
+Pour plus d'information sur le MVC je vous laisse regarder [ici](https://fr.wikipedia.org/wiki/Modèle-vue-contrôleur).  
+En mode MVC l'arborescence du dossier application est la suivante :  
+* config
+* controller
+* helper
+* library
+* model
+* view
+
+**_config_** :  
+Dossier contenant les fichiers de configs du framework plus ceux de l'utilisateur. Pour charger un fichier de config le code est `$this->load->config('nom')`.
+
+**_controller_** :  
+Dossier contenant les contrôleurs (qui sont des class). Toutes les contrôleurs doivent hériter de FC_Controller pour un bon fonctionnement de framework.  
+Les class peuvent être chargées avec le code suivant `$this->load->controller('nom')` et utiliser avec `$this->controller('nom')->methode()`
+
+**_helper_** :  
+Dossier avec les fichiers d'helpers de l'utilisateur (ensemble de fonction sur un thème). Pour les charger le code est `$this->load->helper('nom')`.
+
+**_library_** :  
+Dossier avec les bibliothèques de l'utilisateur (class avec des fonctionnalités sur un thème). Pour les charger le code est `$this->load->library('nom')`, et pour les utiliser `$this->library('nom')->methode()`. Dans les bibliothèques pour utiliser la class fraquicom il faut récupérer une instance avec la fonction `get_instance()`.
+
+**_model_** :  
+Dossier contenant les modèles (qui sont des class). Toutes les modèles doivent hériter de FC_Model pour un bon fonctionnement de framework.  
+Les class peuvent être chargées avec le code suivant `$this->load->model('nom')` et utiliser avec `$this->model('nom')->methode()`
+
+**_view_** :  
+Dossier avec les vues. Les vues peuvent être chargées avec `$this->load->view('nom' [, array('param' => 'val') [, retour = false]])`.  
+Dans les vues (qui ne sont pas des class) $this est indisponible et remplacer par `$fc`
+
+_Pour l'ajax voici deux possibilités : avoir un contrôleur ajax qui gère tous les ajax, ou dans les controller avoir des méthode qui gèrent l'ajax en rapport avec le domaine du contrôleur (ces fonction peuvent commencer par ajx\_ pour être facilement reconnaissable)_
 
 ***
 
