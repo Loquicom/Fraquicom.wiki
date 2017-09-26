@@ -25,4 +25,4 @@
 * String
 * Url
 
-_Toutes les fichiers du framework sont documenté. En cas de doute sur l'utilisation d'une méthode ou d'une fonction n'hésitez pas à aller voir dans le fichier concerné la documentation. Les bibliothèques sont dans system/library/ et les helpers dans system/helper/_
+_Toutes les fichiers du framework sont documentés. En cas de doute sur l'utilisation d'une méthode ou d'une fonction n'hésitez pas à aller voir dans le fichier concerné la documentation. Les bibliothèques sont dans system/library/ et les helpers dans system/helper/_
