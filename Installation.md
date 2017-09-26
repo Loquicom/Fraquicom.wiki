@@ -74,4 +74,4 @@ Il est tous à fait possible d'ajouter d'autre fichier de config et de les charg
 
 ***
 
-[Retour à l'accueil](https://github.com/Loquicom/Fraquicom/wiki) - [Suivant (Modification)](https://github.com/Loquicom/Fraquicom/wiki/Modification/)
+[Suivant (Modification)](https://github.com/Loquicom/Fraquicom/wiki/Modification/)
