@@ -1,8 +1,8 @@
 ## Raccourcis
-* [Routage URL](#routage-url)
-* [Class Fraquicom](#class-fraquicom)
-* [Class Config](#class-config)
-* [Class Loader](#class-loader)
+1. [Routage URL](#routage-url)
+2. [Class Fraquicom](#class-fraquicom)
+3. [Class Config](#class-config)
+4. [Class Loader](#class-loader)
 
 ***
 
@@ -49,6 +49,11 @@ Il y a une particularité pour la bibliothèque ou le model/object appelé datab
 **_POST et GET_** :  
 Il est toujours possible d'accéder au valeur de `$_POST` et `$_GET` directement, cependant la class Fraquicom propose une alternative à travers les méthode post (`$this->post()`) et get (`$this->get()`). Ces fonctions prennent autant de paramètre que de clef nécessaire (`$this->post('clef1', 'clef2, 'clef3')` correspond à `$_POST['clef1']['clef2']['clef3']`) et retourne la valeur ou false si elle ne sont pas présente dans le tableau  
 **Le multi clef est en cours de déploiement**
+
+La documentation de toutes les méthodes de ces class sont disponible dans leurs fichiers : 
+* Fraquicom : system/fc_class/Fraquicom.php
+* Config : system/class/Config.php
+* Loader : system/class/Loader.php
 
 ***
 
