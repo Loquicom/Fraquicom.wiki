@@ -88,4 +88,4 @@ Il est possible d'utiliser des sous dossier pour tous ces type de fichier sauf l
 
 ***
 
-[Précédent (Modification)](https://github.com/Loquicom/Fraquicom/wiki/Modification/) - [Retour à l'accueil](https://github.com/Loquicom/Fraquicom/wiki) - [Suivant (MVC et non MVC)](https://github.com/Loquicom/Fraquicom/wiki/MVC-et-non-MVC)
+[Précédent (Modification)](https://github.com/Loquicom/Fraquicom/wiki/Modification/) - [Suivant (MVC et non MVC)](https://github.com/Loquicom/Fraquicom/wiki/MVC-et-non-MVC)
