@@ -1,8 +1,9 @@
 ## Raccourcis
 1. [Routage URL](#routage-url)
-2. [Class Fraquicom](#class-fraquicom)
-3. [Class Config](#class-config)
-4. [Class Loader](#class-loader)
+2. [Session](#session)
+3. [Class Fraquicom](#class-fraquicom)
+4. [Class Config](#class-config)
+5. [Class Loader](#class-loader)
 
 ***
 
@@ -21,6 +22,15 @@ http://monsite.com/Dossier-1/Dossier-2/.../Dossier-n/fichierPHP
 Si l'utilisateur rentre juste le nom du site il seras redirigé sur le fichier PHP d'accueil du fichier de configuration application/config/route.php (`$route['index'] = 'fichier'` ou `$route['index'] = 'Dossier/.../Dossier/fichier'`).  
 
 Le controller est le fichiers sont chargés à l'aide le la [class Loader](#class-loader) disponilbe dans la class Fraquicom
+
+***
+
+## Session
+La session est automatiquement démarrée par le framework et accessible depuis la variable `$_S`.    
+Si il y a un nom de session indiqué dans le fichier de config alors `$_S` donneras sur un sous tableau de session. Il est fortement recommandé de ne jamais utilisé `$_SESSION` et de toujours passer par `$_S` ou la bibliothèque Session.  
+La bibliothèque Session ajoute des fonctionnalité supplémentaire et une gestion facilité de cette dernières.
+
+**Attention**, il existe trois clefs qui peuvent être présente en session, et qu'il ne faut jamais supprimer ou remplacer. Ces clefs sont _fc_id (toujours présent dans le session), _fc_temp, et fc_flash (presnet uniquement si la bibliothèque est chargée)
 
 ***
 
