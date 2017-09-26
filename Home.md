@@ -6,7 +6,7 @@
 
 ## Bien commencer
 * [Présentation](https://github.com/Loquicom/Fraquicom/wiki/Présentation)
-* MVC et non MVC
+* [MVC et non MVC](https://github.com/Loquicom/Fraquicom/wiki/MVC-et-non-MVC)
 
 ## Bibliothèque
 * Cookie
