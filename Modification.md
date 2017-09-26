@@ -32,4 +32,4 @@ Attention les mises à jours majeurs du framework peuvent modifier ou supprimer 
 
 ***
 
-[Précédent (Installation)](https://github.com/Loquicom/Fraquicom/wiki/Installation/) - [Retour à l'accueil](https://github.com/Loquicom/Fraquicom/wiki) - [Suivant (Présentation)](https://github.com/Loquicom/Fraquicom/wiki/Présentation)
+[Précédent (Installation)](https://github.com/Loquicom/Fraquicom/wiki/Installation/) - [Suivant (Présentation)](https://github.com/Loquicom/Fraquicom/wiki/Présentation)
