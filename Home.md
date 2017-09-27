@@ -1,3 +1,5 @@
+![Logo Fraquicom](http://img.loquicom.fr/fraquicom.svg) Fraquicom
+
 # Sommaire  - /!\ Wiki en rédaction -
 
 ## Installation et Modification
