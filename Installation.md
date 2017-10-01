@@ -33,7 +33,10 @@ Il y a deux catégorie dans le fichier :
 **_Mode_** :  
 * mvc -> Indiquer si l'on utilise une architecture mvc ou non pour le projet, pour l'activer mettre la valeur on, pour le désactiver n'importe quelle autre valeur 
 
-**_root_** :  
+**_Route_** :  
+* routage_asset -> Indique si le framework s'occupe aussi de router les URL vers les assets. Si activé il est possible d'activer asset_security dans le fichier de config route.php
+
+**_Root_** :  
 * fileroot -> Le chemin sur le serveur depuis ma racine du site  
 * webroot -> L'url de l'index du site  
 Il est conseillé de laisser vide fileroot et webroot et de laisser le framework déterminé seul les valeurs
