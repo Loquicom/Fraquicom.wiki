@@ -71,7 +71,7 @@ Les informations de connexion à la base de données, ainsi que la possibilité 
 Indiquer les fichiers à charger au chargement du framework. Le all permet de charger tous les fichiers d'un type
 
 **_route.php_** :  
-Indique le fichier a charger comme page d'index, ainsi que la page pour les erreurs 404
+Indique le fichier a charger comme page d'index, la page pour les erreurs 404, l'activation ou non de l'url unique pour les assets (asset_security), ainsi que les règles de routage de l'application
 
 Il est tous à fait possible d'ajouter d'autre fichier de config et de les charger soit au démarage dans le fichier load.php, soit après avec le [Loader]() du framework  
 
