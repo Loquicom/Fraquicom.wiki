@@ -19,9 +19,11 @@ Si juste le controller est indiqué, la méthode index de ce dernier est chargé
 **_Non MVC_** :  
 Dans ce mode l'url se dépose de la façon suivante :  
 http://monsite.com/Dossier-1/Dossier-2/.../Dossier-n/fichierPHP  
-Si l'utilisateur rentre juste le nom du site il seras redirigé sur le fichier PHP d'accueil du fichier de configuration application/config/route.php (`$route['index'] = 'fichier'` ou `$route['index'] = 'Dossier/.../Dossier/fichier'`).  
+Si l'utilisateur rentre juste le nom du site il seras redirigé sur le fichier PHP d'accueil du fichier de configuration application/config/route.php (`$route['index'] = 'fichier'` ou `$route['index'] = 'Dossier/.../Dossier/fichier'`).
 
-Le controller est le fichiers sont chargés à l'aide le la [class Loader](#class-loader) disponilbe dans la class Fraquicom
+Il est aussi possible de définir ses propres règles de routage dans le fichier de config route.php  
+
+Le controller et les fichiers sont chargés à l'aide le la [class Loader](#class-loader) disponible dans la class Fraquicom
 
 ***
 
